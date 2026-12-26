@@ -1,0 +1,228 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+section {
+    padding: 2rem;
+    margin: 2rem auto;
+    width: 90%;
+    max-width: 1200px;
+}
+
+h2 {
+    margin-bottom: 1.5rem;
+}
+
+/* დავალება 1 */
+
+.intro {
+    text-align: center;
+}
+
+.intro p {
+    margin: 1rem;
+}
+
+.intro img {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* დავალება 2 */
+
+.box {
+    background: red;
+    color: white;
+    padding: 3rem;
+    text-align: center;
+}
+
+/* დავალება 3 */
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.card {
+    background: white;
+    padding: 1rem;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    max-width: 100%;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+}
+
+.card p {
+    font-size: 1em;
+}
+
+/* დავალება 4 */
+
+.flex-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    background: lightblue;
+    gap: 1rem;
+}
+
+.grid-nav {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    padding: 1.5rem;
+    background: lightgreen;
+    gap: 1rem;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+}
+
+button {
+    padding: 0.8rem 1.5rem;
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.comparison {
+    margin-top: 1.5rem;
+    line-height: 1.6;
+}
+
+/* დავალება 5 */
+
+.hero {
+    min-height: 80vh;
+    background: #14213d;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin: 1rem;
+}
+
+.services {
+    text-align: center;
+}
+
+.services-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 2vw;
+}
+
+.service {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.service h3 {
+    margin-bottom: 1rem;
+}
+
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+
+    .box {
+        background: yellow;
+        color: black;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+    }
+
+}
+
+/* Desktop */
+
+@media (min-width: 1024px) {
+
+    .box {
+        background: green;
+        color: white;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero {
+        min-height: 90vh;
+    }
+
+}
+
+/* Mobile Navigation */
+
+@media (max-width: 767px) {
+
+    .flex-nav,
+    .grid-nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+}

@@ -1,0 +1,59 @@
+
+.box1 {
+    display: flex;
+    justify-content: center;
+}
+
+.box2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box3 {
+    display: flex;
+    align-items: center;
+    height: 200px;
+}
+
+.box4 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.box5 {
+    display: flex;
+    align-items: flex-end;
+    height: 400px;
+}
+
+.card {
+    background: lightblue;
+    border: 2px solid blue;
+    padding: 20px;
+    margin: 10px;
+}
+
+.small {
+    background: lightgreen;
+    padding: 10px;
+}
+
+.red {
+    background: red;
+    padding: 20px;
+}
+
+.green {
+    background: green;
+    padding: 20px;
+}
+
+.yellow {
+    background: yellow;
+    padding: 20px;
+}
+
+.purple {
+    background: purple;
+    padding: 20px;
+}

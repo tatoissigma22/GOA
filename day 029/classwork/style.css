@@ -1,0 +1,26 @@
+
+
+.card {
+    width: 300px;
+    height: 200px;
+    background-color: lightblue;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 25px;
+    color: darkblue;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    font-size: 18px;
+    color: darkgreen;
+    font-family: Georgia, serif;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+    border-radius: 8px;
+}

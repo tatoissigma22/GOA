@@ -1,0 +1,86 @@
+
+body {
+    background: lightgray;
+}
+
+.a, .b, .c {
+    display: block;
+    width: 150px;
+    height: 50px;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px gray;
+}
+
+.a {
+    background: lightblue;
+}
+
+.b {
+    background: lightgreen;
+}
+
+.c {
+    background: pink;
+}
+
+button {
+    display: inline;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+}
+
+.d {
+    background: red;
+}
+
+.e {
+    background: blue;
+}
+
+.f {
+    background: green;
+}
+
+.g {
+    background: purple;
+}
+
+.card {
+    display: inline-block;
+    width: 100px;
+    height: 60px;
+    padding: 10px;
+    margin: 5px;
+    background: orange;
+    border-radius: 10px;
+}
+
+nav {
+    background: black;
+    padding: 10px;
+    width: 100px;
+}
+
+nav a {
+    display: block;
+    color: white;
+    padding: 5px;
+}
+
+.box {
+    display: inline-block;
+    background: lightblue;
+    border: 2px solid black;
+    box-shadow: 2px 2px 5px gray;
+    padding: 15px;
+    margin: 5px;
+}
+
+.hide {
+    display: none;
+    background: red;
+}

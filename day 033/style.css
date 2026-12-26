@@ -1,0 +1,50 @@
+
+.a {
+    background: red;
+    width: 100px;
+    height: 50px;
+    position: static;
+}
+
+.b {
+    background: green;
+    width: 120px;
+    height: 60px;
+    position: static;
+}
+
+.c {
+    background: blue;
+    width: 140px;
+    height: 70px;
+    position: static;
+}
+
+.relative {
+    background: yellow;
+    width: 100px;
+    height: 50px;
+    position: relative;
+    top: 30px;
+    left: 50px;
+}
+
+.box {
+    background: gray;
+    width: 300px;
+    height: 150px;
+    position: relative;
+}
+
+.child {
+    background: orange;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+button {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}

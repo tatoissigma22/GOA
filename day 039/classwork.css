@@ -1,0 +1,95 @@
+
+/* დავალება 1 */
+.box1 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.card {
+    width: 100px;
+    height: 100px;
+}
+
+.red {
+    background: red;
+}
+
+.blue {
+    background: blue;
+}
+
+.green {
+    background: green;
+}
+
+.yellow {
+    background: yellow;
+}
+
+.purple {
+    background: purple;
+}
+
+
+/* დავალება 2 */
+.box2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.square {
+    background: blue;
+    margin: 5px;
+}
+
+.small {
+    width: 50px;
+    height: 50px;
+}
+
+.medium {
+    width: 80px;
+    height: 80px;
+}
+
+.big {
+    width: 110px;
+    height: 110px;
+}
+
+
+/* დავალება 3 */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: lightgray;
+    padding: 10px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+
+/* დავალება 4 */
+.box4 {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* დავალება 5 */
+.box5 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}

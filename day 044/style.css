@@ -1,0 +1,80 @@
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.container div {
+    background-color: blue;
+    color: white;
+    padding: 30px;
+}
+
+/* დავალება 1 */
+.one div:first-child {
+    grid-column: span 2;
+}
+
+/* დავალება 2 */
+.two div:nth-child(2) {
+    grid-row: span 2;
+}
+
+/* დავალება 3 */
+.three div:first-child {
+    grid-column: span 2;
+}
+
+.three div:nth-child(4) {
+    grid-row: span 2;
+}
+
+.three div:nth-child(7) {
+    grid-column: span 2;
+}
+
+/* დავალება 4 */
+.four {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 80px 200px 80px;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+    gap: 10px;
+}
+
+header {
+    background-color: blue;
+    grid-area: header;
+}
+
+aside {
+    background-color: green;
+    grid-area: sidebar;
+}
+
+main {
+    background-color: orange;
+    grid-area: main;
+}
+
+footer {
+    background-color: red;
+    grid-area: footer;
+}
+
+/* დავალება 5 */
+.five {
+    grid-template-rows: 100px 100px;
+    justify-items: center;
+    align-items: center;
+}
+
+.five div {
+    width: 60px;
+    height: 60px;
+    padding: 0;
+}

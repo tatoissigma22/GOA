@@ -1,0 +1,77 @@
+
+/* დავალება 1 */
+h1 {
+    color: blue;
+}
+
+/* დავალება 2 */
+.flex {
+    display: flex;
+    gap: 10px;
+}
+
+.flex div {
+    background: lightblue;
+    padding: 30px;
+}
+
+/* დავალება 3 */
+.cards {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.cards div {
+    background: lightgreen;
+    padding: 30px;
+    flex: 1;
+}
+
+/* დავალება 4 */
+nav {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+/* დავალება 5 */
+header, main, footer {
+    padding: 30px;
+    text-align: center;
+    background: lightgray;
+    margin-top: 10px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    /* დავალება 1 */
+    h1 {
+        color: red;
+    }
+
+    /* დავალება 2 */
+    .flex {
+        flex-direction: column;
+    }
+
+    /* დავალება 3 */
+    .cards {
+        flex-direction: column;
+    }
+
+    /* დავალება 4 */
+    nav {
+        flex-direction: column;
+    }
+
+    /* დავალება 5 */
+    header, main, footer {
+        width: auto;
+    }
+}
